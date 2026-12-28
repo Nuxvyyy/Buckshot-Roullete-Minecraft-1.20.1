@@ -1,0 +1,7 @@
+{
+  "schemaVersion": 1, "id": "peluru", "version": "2.0.0", "name": "Peluru Taruhan",
+  "description": "Duel shotgun tebak peluru di meja.",
+  "environment": "*",
+  "entrypoints": { "main": ["id.gw.peluru.Peluru"], "client": ["id.gw.peluru.client.PeluruClient"] },
+  "depends": { "fabricloader": ">=0.15", "minecraft": "1.20.1", "fabric-api": "*", "java": ">=17" }
+}
